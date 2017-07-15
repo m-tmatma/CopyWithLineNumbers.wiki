@@ -1,5 +1,3 @@
-# Checklist for Release
-
 ## default configuration
 
 1. Open Option dialog
